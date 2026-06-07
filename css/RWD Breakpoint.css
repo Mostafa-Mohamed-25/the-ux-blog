@@ -529,23 +529,19 @@
   }
   .Menu-Bar ul li {
     width: 25%;
+    position: relative;
     display: flex;
     justify-content: center;
     align-self: center;
-    margin-right: 0px;
+    margin: 0px;
     font-size: 14px;
     font-weight: 600;
   }
-  .Menu-Bar ul li a {
-    display: flex;
-    justify-content: center;
-    align-self: center;
-    width: 100%;
-  }
   .Menu-Bar ul li a i {
     display: inline;
+    position: absolute;
+    left: 190px;
     font-family: 12px;
-    margin-left: 16px;
     color: #636363;
   }
   /* btn */
